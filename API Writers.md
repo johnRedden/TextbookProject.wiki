@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ [API](API Reference) ▸ **Writers**
+
 API Writers are the first class of api that requires authentication. Please refer to the authentication portion of this wiki to better understand the nature of this requirement. These calls handle the creation and update of this projects entities.
 
 These calls have a collective set of error codes described below:
