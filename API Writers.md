@@ -1,6 +1,8 @@
 > [Wiki](Home) ▸ [API](API Reference) ▸ **Writers**
 
-API Writers are the first class of api that requires authentication. Please refer to the authentication portion of this wiki to better understand the nature of this requirement. These calls handle the creation and update of this projects entities.
+_These calls are limited to authorized users only, refer to [Authentication](Authentication Reference) to better understand the nature of this requirement._
+
+These calls handle the creation and update of this projects entities.
 
 These calls have a collective set of error codes described below:
 ```
@@ -23,7 +25,7 @@ Code:   Message
 
     Creation: Requires a valid catalog name and new book name. This call will make a new book and assign an id.
     
-    Update: If given a valid ID, all additional parameters (including CatalogName and BookName) will update the existing book with this new information.
+    Update: If given a valid ID, all additional parameters (including `CatalogName` and `BookName`) will update the existing book with this new information.
   * **/api/makeChapter**
     * Method: POST
     * Required Parameters: {BookID, ChapterName} OR {ID}
@@ -31,7 +33,7 @@ Code:   Message
 
     Creation: Requires a valid book id and new chapter name. This call will make a new chapter and assign an id.
     
-    Update: If given a valid ID, all additional parameters (including BookID and ChapterName) will update the existing chapter with this new information.
+    Update: If given a valid ID, all additional parameters (including `BookID` and `ChapterName`) will update the existing chapter with this new information.
   * **/api/makeSection**
     * Method: POST
     * Required Parameters: {ChapterID, SectionName} OR {ID}
@@ -39,7 +41,7 @@ Code:   Message
 
     Creation: Requires a valid chapter id and new section name. This call will make a new section and assign an id.
     
-    Update: If given a valid ID, all additional parameters (including ChapterID and SectionName) will update the existing section with this new information.
+    Update: If given a valid ID, all additional parameters (including `ChapterID` and `SectionName`) will update the existing section with this new information.
   * **/api/makeObjective**
     * Method: POST
     * Required Parameters: {SectionID, ObjectiveName} OR {ID}
@@ -47,4 +49,4 @@ Code:   Message
 
     Creation: Requires a valid section id and new objective name. This call will make a new objective and assign an id.
     
-    Update: If given a valid ID, all additional parameters (including SectionID and ObjectiveName) will update the existing objective with this new information.
+    Update: If given a valid ID, all additional parameters (including `SectionID` and `ObjectiveName`) will update the existing objective with this new information.
