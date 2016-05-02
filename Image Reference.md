@@ -7,6 +7,7 @@ This functionality is incorporated as a part of Google Cloud Storage. For develo
 ### **Requesting an Image**
 
   - The request of an image is very simple. You only need a valid image id given upon upload or found in the browser. After you have a key, make a request to `/image?id=<image id>`.
+  
 ### **Browser**
 
   - The image browser is a page where you can see currently uploaded images and upload more images into storage. It can be found at `/image/browser`
