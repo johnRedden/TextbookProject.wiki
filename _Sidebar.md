@@ -10,4 +10,6 @@
   - [[API Readers]]
   - [[API Deleters]]
 - [Login and Authentication](Authentication Reference)
-- [Images](Image Refrence)
+- [Images](Image Reference)
+
+

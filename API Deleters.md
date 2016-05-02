@@ -9,7 +9,7 @@ These calls have a collective set of error codes described below:
 Code:   Message
   0 :   Success, all actions completed.
 400 :   Failure, required parameters missing; check reason for missing parameter.
-418 :   Failure, authentication error; check login status or permission to verify ability to preform this action.
+418 :   Failure, authentication error; check login status or permission to verify ability to perform this action.
 500 :   Failure, Internal Services Error. Thrown when removal from Datastore cannot be completed.
 ```
 
@@ -47,3 +47,4 @@ Code:   Message
   * Optional Parameters: _NA_
 
   Will delete an objective that has ID. ID must be a valid 64 bit integer.
+

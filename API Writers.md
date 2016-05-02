@@ -9,7 +9,7 @@ These calls have a collective set of error codes described below:
 Code:   Message
   0 :   Success, all actions completed.
 400 :   Failure, required parameters missing; check reason for missing parameter.
-418 :   Failure, authentication error; check login status or permission to verify ability to preform this action.
+418 :   Failure, authentication error; check login status or permission to verify ability to perform this action.
 ```
 
   * **/api/makeCatalog**
@@ -50,3 +50,4 @@ Code:   Message
     Creation: Requires a valid section id and new objective name. This call will make a new objective and assign an id.
     
     Update: If given a valid ID, all additional parameters (including `SectionID` and `ObjectiveName`) will update the existing objective with this new information.
+
