@@ -1,0 +1,3 @@
+# Images Documenation
+
+## Wiki > Images
