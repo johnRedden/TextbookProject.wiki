@@ -13,6 +13,6 @@
   - [Login Structure](Authentication Reference#structure)
   - [Examples](Authentication Reference#examples)
 - [Images](Image Reference)
-  - [GCS Install Instructions](GCSInstall)
+  - [GCS Install Instructions](GCS Install)
 
 

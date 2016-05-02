@@ -14,37 +14,47 @@ Code:   Message
 ```
 
 * **/api/deleteCatalog**
-  * Method: POST
-  * Required Parameters: ID
-  * Optional Parameters: _NA_
+  ```
+  Method: POST
+  Required Parameters: ID
+  Results: JSON
+  ```
 
   Will delete a catalog that has ID and all structures who have this catalog as a parent. ID must be a valid non-nil string.
 
 * **/api/deleteBook**
-  * Method: 
-  * Required Parameters: ID
-  * Optional Parameters: _NA_
+  ```
+  Method: POST
+  Required Parameters: ID
+  Results: JSON
+  ```
 
   Will delete a book that has ID and all structures who have this book as a parent. ID must be a valid 64 bit integer.
 
 * **/api/deleteChapter**
-  * Method: 
-  * Required Parameters: ID
-  * Optional Parameters: _NA_
+  ```
+  Method: POST
+  Required Parameters: ID
+  Results: JSON
+  ```
 
   Will delete a chapter that has ID and all structures who have this chapter as a parent. ID must be a valid 64 bit integer.
 
 * **/api/deleteSection**
-  * Method: 
-  * Required Parameters: ID
-  * Optional Parameters: _NA_
+  ```
+  Method: POST
+  Required Parameters: ID
+  Results: JSON
+  ```
 
   Will delete a section that has ID and all structures who have this section as a parent. ID must be a valid 64 bit integer.
 
 * **/api/deleteObjective**
-  * Method: 
-  * Required Parameters: ID
-  * Optional Parameters: _NA_
+  ```
+  Method: POST
+  Required Parameters: ID
+  Results: JSON
+  ```
 
   Will delete an objective that has ID. ID must be a valid 64 bit integer.
 
