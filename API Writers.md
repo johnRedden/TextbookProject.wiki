@@ -2,6 +2,8 @@
 
 _These calls are limited to authorized users only, refer to [Authentication](Authentication Reference) to better understand the nature of this requirement._
 
+Current Permission Requirement: **Writer**
+
 These calls handle the creation and update of this projects entities.
 
 These calls have a collective set of error codes described below:

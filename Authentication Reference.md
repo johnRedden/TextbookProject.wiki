@@ -5,6 +5,15 @@ Authenticating users and maintaining session is an important part of any website
 Structure
 ==============================
 
+### **Permission Levels**
+
+  Currently there are three levels of permissions you may have on this website:
+  ```
+  Reader        : Read Only permissions. May not Create, Delete, Modify
+  Writer        : Creation permissions. May not Delete
+  Administrator : All permissions. May Create, Delete, Modify
+  ```
+
 ### **Login/Register**
 
   Login and registration are found at the url's `/login` and `/register` respectively. Both have functionality to redirect back to the original page if `?redirect` has been set to the url of the caller. Login will redirect over to registration if it detects that the user has never logged in before.
@@ -25,7 +34,7 @@ Structure
   ```go
   type PermissionUser struct {
     Name       string
-    Permission string
+    Permission int
     ID         string
     Email      string
   }
@@ -71,6 +80,19 @@ Examples
     // 2. User has timed out from their last session
     // You may handle this however you wish.
   }
+  ```
+
+### **Example: Verifying Permission Level**
+
+  Checking that a user has correct permissions is just as simple as checking that they are logged in.
+
+  This is an example for GoLang Appengine project:
+  ```go
+  if validPerm, permissionErr := HasPermission(w, r, MinimalPermissionLevel); !permissionErr {
+    // User has not passed permissions,
+    // You may handle this however you wish.
+  }
+  // User has passed with minimal permissions
   ```
 
 ### **Example: Retrieving a Logged-In User's Info**
