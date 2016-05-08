@@ -15,10 +15,12 @@ Code:   Message
 500 :   Failure, Internal Services Error. Thrown when removal from Datastore cannot be completed.
 ```
 
+------------------------------------------
+
 * **/api/deleteCatalog**
   ```
   Method: POST
-  Required Parameters: ID
+  Mandatory Parameters: ID
   Results: JSON
   ```
 
@@ -27,7 +29,7 @@ Code:   Message
 * **/api/deleteBook**
   ```
   Method: POST
-  Required Parameters: ID
+  Mandatory Parameters: ID
   Results: JSON
   ```
 
@@ -36,7 +38,7 @@ Code:   Message
 * **/api/deleteChapter**
   ```
   Method: POST
-  Required Parameters: ID
+  Mandatory Parameters: ID
   Results: JSON
   ```
 
@@ -45,7 +47,7 @@ Code:   Message
 * **/api/deleteSection**
   ```
   Method: POST
-  Required Parameters: ID
+  Mandatory Parameters: ID
   Results: JSON
   ```
 
@@ -54,7 +56,7 @@ Code:   Message
 * **/api/deleteObjective**
   ```
   Method: POST
-  Required Parameters: ID
+  Mandatory Parameters: ID
   Results: JSON
   ```
 

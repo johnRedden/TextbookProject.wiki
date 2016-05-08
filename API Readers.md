@@ -2,6 +2,8 @@
 
 API Readers are distinct in that no authorization is required to use these calls. This group has two subgroups to it: Singular and Collection.
 
+------------------------------------------
+
 ### **Singular**
 
 Singular readers are calls designed for the _complete_ information of a particular entity.
@@ -9,7 +11,7 @@ Singular readers are calls designed for the _complete_ information of a particul
 * **/api/catalog.xml**
   ```
   Method: GET
-  Required Parameters: ID
+  Mandatory Parameters: ID
   Results: XML
   ```
 
@@ -19,7 +21,7 @@ Singular readers are calls designed for the _complete_ information of a particul
 * **/api/book.xml**
   ```
   Method: GET
-  Required Parameters: ID
+  Mandatory Parameters: ID
   Results: XML
   ```
 
@@ -28,7 +30,7 @@ Singular readers are calls designed for the _complete_ information of a particul
 * **/api/chapter.xml**
   ```
   Method: GET
-  Required Parameters: ID
+  Mandatory Parameters: ID
   Results: XML
   ```
 
@@ -37,7 +39,7 @@ Singular readers are calls designed for the _complete_ information of a particul
 * **/api/section.xml**
   ```
   Method: GET
-  Required Parameters: ID
+  Mandatory Parameters: ID
   Results: XML
   ```
 
@@ -46,7 +48,7 @@ Singular readers are calls designed for the _complete_ information of a particul
 * **/api/objective.html**
   ```
   Method: GET
-  Required Parameters: ID
+  Mandatory Parameters: ID
   Results: HTML Snippet
   ```
 
@@ -100,7 +102,7 @@ Singular readers are calls designed for the _general_ information of a particula
 * /toc
   ```
   Method: GET
-  Required Parameters: ID
+  Mandatory Parameters: ID
   Results: XML
   ```
 
