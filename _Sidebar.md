@@ -4,29 +4,23 @@
 
 ### TextbookProject
 
-<!-- Home Page -->
 - [[Home]]
 - [Site Map](Home#sitemap)
-
-<!-- Module: Core -->
 - [Core Structure](Textbook Structure)
-- [API Calls](API Reference)
-  - [[API Readers]]
-  - [[API Writers]]
-  - [[API Deleters]]
-
-<!-- Module: Problems -->
+    - [Catalogs](Textbook Structure#Catalogs)
+    - [Books](Textbook Structure#Books)
+    - [Chapters](Textbook Structure#Chapters)
+    - [Sections](Textbook Structure#Sections)
+    - [Objectives](Textbook Structure#Objectives)
+- [Core API](API Reference)
+  - [Core Readers](API Readers)
+  - [Core Writers](API Writers)
+  - [Core Deleters](API Deleters)
 - [Exercises](Exercise Structure)
   - [API Reference](Exercise API)
-
-<!-- Module: Images -->
 - [Images](Image Reference)
   - [GCS Install Instructions](GCS Install)
-
-<!-- Module: Session/Auth -->
 - [Login and Authentication](Authentication Reference)
   - [Login Structure](Authentication Reference#structure)
   - [Examples](Authentication Reference#examples)
-  
-<!-- Module: Admin -->
 - [[Admin Console]]
