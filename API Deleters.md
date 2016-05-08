@@ -24,7 +24,7 @@ Code:   Message
   Results: JSON
   ```
 
-  Will delete a catalog that has ID and all structures who have this catalog as a parent. ID must be a valid non-nil string.
+  Will delete a catalog that has ID and all structures who have this catalog as a parent. ID must be a valid 64 bit integer.
 
 * **/api/deleteBook**
   ```

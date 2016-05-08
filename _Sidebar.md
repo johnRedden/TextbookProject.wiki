@@ -5,13 +5,12 @@
 ### TextbookProject
 
 - [[Home]]
-- [Site Map](Home#sitemap)
 - [Core Structure](Textbook Structure)
-    - [Catalogs](Textbook Structure#catalogs)
-    - [Books](Textbook Structure#books)
-    - [Chapters](Textbook Structure#chapters)
-    - [Sections](Textbook Structure#sections)
-    - [Objectives](Textbook Structure#objectives)
+  - [Catalogs](Textbook Structure#catalogs)
+  - [Books](Textbook Structure#books)
+  - [Chapters](Textbook Structure#chapters)
+  - [Sections](Textbook Structure#sections)
+  - [Objectives](Textbook Structure#objectives)
 - [Core API](API Reference)
   - [Core Readers](API Readers)
   - [Core Writers](API Writers)
