@@ -2,7 +2,7 @@
 
 **TextbookProject** is an Google Appengine project designed to create, store, edit, and read everything with regards to a college level textbook.
 
-*Copywrite Here (c)*
+*© 2016 [eduNetSystems.com](http://www.edunetsystems.com/)*
 
 ## **Resources**
 
