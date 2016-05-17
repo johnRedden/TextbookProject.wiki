@@ -99,7 +99,7 @@ Singular readers are calls designed for the _general_ information of a particula
   ```
 
   Call will return a list of currently available objectives. Results may be limited by id of parent section. Errors are handled same as above.
-* /toc
+* /api/toc.xml
   ```
   Method: GET
   Mandatory Parameters: ID

@@ -3,7 +3,6 @@
 This section of the wiki is to describe the structure of a textbook and it's many parts. As the name implies, this is only the core functionality. Additional modules are:
 
 - [Images](Image Reference)
-- [Exercises](Exercise Structure)
 
 ## Catalogs
 
@@ -89,3 +88,18 @@ An objective is a child of section in that it is one key aspect or goal in the u
 
 It's functionality is as a small learning topic within the confines of everything above it. An objective knows itself by Title, Author, Parent, and ID. It has some meaning outside of the confines of a section but little outside of a book.
 
+## Exercises
+
+```go
+type Exercise struct {
+    Instruction string
+    Question    template.HTML `datastore:",noindex"`
+    Solution    template.HTML `datastore:",noindex"`
+    Parent      int64
+    ID          int64 `datastore:"-"`
+}
+```
+
+An Exercise is a child of objective in that it is one problem to demonstrate or teach the learning topic of objective. It has Instruction, Question, Solution, Parent (in objective), and an internal ID.
+
+It's functionality is as a small example of the topic above it. An exercise knows itself by Instruction, Parent, and ID. It holds little meaning outside of an objective.

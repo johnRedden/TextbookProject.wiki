@@ -30,7 +30,7 @@ Successful calls will additionaly have a key "object" this will include `Title` 
 
 -------------------------------------------
 
-  * **/api/makeCatalog**
+  * **/api/create/catalog**
     ```
     Method: POST
     Mandatory Parameters: {CatalogName} OR {ID}
@@ -44,7 +44,7 @@ Successful calls will additionaly have a key "object" this will include `Title` 
 
     Creation Mode: If an `ID` is not passed, this call reqiures that `CatalogName` is passed for the creation of a new catalog. Any optional parameters are also set at this time.
 
-  * **/api/makeBook**
+  * **/api/create/book**
     ```
     Method: POST
     Mandatory Parameters: {CatalogID, BookName} OR {ID}
@@ -56,7 +56,7 @@ Successful calls will additionaly have a key "object" this will include `Title` 
     
     Update: If given a valid ID, all additional parameters (including `CatalogID` and `BookName`) will update the existing book with this new information.
 
-  * **/api/makeChapter**
+  * **/api/create/chapter**
     ```
     Method: POST
     Mandatory Parameters: {BookID, ChapterName} OR {ID}
@@ -68,7 +68,7 @@ Successful calls will additionaly have a key "object" this will include `Title` 
     
     Update: If given a valid ID, all additional parameters (including `BookID` and `ChapterName`) will update the existing chapter with this new information.
 
-  * **/api/makeSection**
+  * **/api/create/section**
     ```
     Method: POST
     Mandatory Parameters: {ChapterID, SectionName} OR {ID}
@@ -80,7 +80,7 @@ Successful calls will additionaly have a key "object" this will include `Title` 
     
     Update: If given a valid ID, all additional parameters (including `ChapterID` and `SectionName`) will update the existing section with this new information.
     
-  * **/api/makeObjective**
+  * **/api/create/objective**
     ```
     Method: POST
     Mandatory Parameters: {SectionID, ObjectiveName} OR {ID}
@@ -92,3 +92,14 @@ Successful calls will additionaly have a key "object" this will include `Title` 
     
     Update: If given a valid ID, all additional parameters (including `SectionID` and `ObjectiveName`) will update the existing objective with this new information.
 
+  * **/api/create/exercise**
+    ```
+    Method: POST
+    Mandatory Parameters: {ObjectiveID} OR {ID}
+    Optional Parameters: Instruction, Question, Solution
+    Results: JSON
+    ```
+
+    Creation: Requires a valid objective id. This call will make a new exercise and assign an id.
+    
+    Update: If given a valid ID, all additional parameters will update the existing exercise with this new information.

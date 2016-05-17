@@ -17,7 +17,7 @@ Code:   Message
 
 ------------------------------------------
 
-* **/api/deleteCatalog**
+* **/api/delete/catalog**
   ```
   Method: POST
   Mandatory Parameters: ID
@@ -26,7 +26,7 @@ Code:   Message
 
   Will delete a catalog that has ID and all structures who have this catalog as a parent. ID must be a valid 64 bit integer.
 
-* **/api/deleteBook**
+* **/api/delete/book**
   ```
   Method: POST
   Mandatory Parameters: ID
@@ -35,7 +35,7 @@ Code:   Message
 
   Will delete a book that has ID and all structures who have this book as a parent. ID must be a valid 64 bit integer.
 
-* **/api/deleteChapter**
+* **/api/delete/chapter**
   ```
   Method: POST
   Mandatory Parameters: ID
@@ -44,7 +44,7 @@ Code:   Message
 
   Will delete a chapter that has ID and all structures who have this chapter as a parent. ID must be a valid 64 bit integer.
 
-* **/api/deleteSection**
+* **/api/delete/section**
   ```
   Method: POST
   Mandatory Parameters: ID
@@ -53,7 +53,7 @@ Code:   Message
 
   Will delete a section that has ID and all structures who have this section as a parent. ID must be a valid 64 bit integer.
 
-* **/api/deleteObjective**
+* **/api/delete/objective**
   ```
   Method: POST
   Mandatory Parameters: ID
@@ -61,4 +61,13 @@ Code:   Message
   ```
 
   Will delete an objective that has ID. ID must be a valid 64 bit integer.
+
+* **/api/delete/exercise**
+  ```
+  Method: POST
+  Mandatory Parameters: ID
+  Results: JSON
+  ```
+
+  Will delete an exercise that has ID. ID must be a valid 64 bit integer.
 

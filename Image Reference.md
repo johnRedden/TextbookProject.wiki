@@ -18,7 +18,7 @@ This functionality is incorporated as a part of Google Cloud Storage. For develo
 
 ### **Uploading Images**
 
-  Uploading images are a two step process. The first, an html form for selection of a file to upload. The second, a post call to the url `/api/makeImage`
+  Uploading images are a two step process. The first, an html form for selection of a file to upload. The second, a post call to the url `/api/create/image`
 
   Current Permission Requirement: **Writer**
 
@@ -26,7 +26,7 @@ This functionality is incorporated as a part of Google Cloud Storage. For develo
 
     This is the form given to the user to allow local file selection. Once a file is selected, the user must press the submit button to begin the post call.
 
-  - API: `/api/makeImage`
+  - API: `/api/create/image`
     ```
     Method: POST
     Required Parameters: oid
@@ -40,7 +40,7 @@ This functionality is incorporated as a part of Google Cloud Storage. For develo
 
   Current Permission Requirement: **Administrator**
 
-  - /api/deleteImage
+  - /api/delete/image
     ```
     Method: POST
     Required Parameters: id
