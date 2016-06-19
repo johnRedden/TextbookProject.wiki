@@ -5,15 +5,6 @@ Authenticating users and maintaining session is an important part of any website
 Structure
 ==============================
 
-### **Permission Levels**
-
-  Currently there are three levels of permissions you may have on this website:
-  ```
-  Reader        : Read Only permissions. May not Create, Delete, Modify
-  Writer        : Creation permissions. May not Delete
-  Administrator : All permissions. May Create, Delete, Modify
-  ```
-
 ### **Login/Register**
 
   Login and registration are found at the url's `/login` and `/register` respectively. Both have functionality to redirect back to the original page if `?redirect` has been set to the url of the caller. Login will redirect over to registration if it detects that the user has never logged in before.
