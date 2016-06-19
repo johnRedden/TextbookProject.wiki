@@ -2,10 +2,11 @@
 
 Authenticating users and maintaining session is an important part of any website, particularly those that handle user data. Below is the documentation regarding how ours accomplishes this.
 
-Structure
-==============================
+### **Registration**
 
-### **Login/Register**
+### **Logging Out**
+
+### **Login**
 
   Login and registration are found at the url's `/login` and `/register` respectively. Both have functionality to redirect back to the original page if `?redirect` has been set to the url of the caller. Login will redirect over to registration if it detects that the user has never logged in before.
 
@@ -19,18 +20,6 @@ Structure
 
   Server-side memcache on the other hand holds the user's Permission User. This is a structure that will be detailed later. This too deletes one hour after creation. For more information on memcache you may read google's [memcache Documentation](https://cloud.google.com/appengine/docs/go/memcache/reference).
 
-### **Permission User**
-  
-  Permission User is a structure to handle the following information:
-  ```go
-  type PermissionUser struct {
-    Name       string
-    Permission int
-    ID         string
-    Email      string
-  }
-  ```
-  This struct is the backbone of defining both the information stored about a user and the permissions on data that a user has access to. This struct is created and then submitted to both datastore and memcache. When checking if a user has ever been registered, it is the long-term copy in datastore that is checked.
   
 Examples
 ===============================
