@@ -24,5 +24,5 @@
 - [User Information](User Information)
   - [User Structure](User Information#user)
   - [Permission Levels](User Information#permission)
-  - [Permission Levels](User Information#examples)
+  - [Examples](User Information#examples)
 - [[Admin Console]]
