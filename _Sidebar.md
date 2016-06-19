@@ -21,4 +21,7 @@
 - [Login and Authentication](Authentication Reference)
   - [Login Structure](Authentication Reference#structure)
   - [Examples](Authentication Reference#examples)
+- [User Information](User Information)
+  - [User Structure](User Information#user)
+  - [Permission Levels](User Information#permission)
 - [[Admin Console]]
