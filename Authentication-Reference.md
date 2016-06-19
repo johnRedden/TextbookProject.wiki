@@ -29,61 +29,24 @@ Examples
 
 ### **Example: Creating a Session**
 
-  Creation of a session is relatively easy depending on the information you wish to hold onto in regards to temporary storage.
+  Creation of a session is very simple as all you need is the user information.
 
   This is an example for GoLang Appengine project:
   ```go
-  // Gather information wanted in memcache
-  newPermissionUser := MakePermissionUser(inName, inPermission, u)
-
-  // Create memcache callback for information to store.
-  memcacheValue := func(u *user.User) string {
-    return newPermissionUser.ToString()
-  }
-
-  // Create Session
-  sessionError := CreateSession(w, r, memcacheValue)
-  HandleError(sessionError)
+  // user information is stored in variable u
+  http.SetCookie(res, MakeSessionCookie(u))
 
   // Session is now created and live for use.
   ```
 
-  _Why was a function passed to CreateSession?_:
-  - This function returns the value that we wish to store in memcache. This allows for a very strong level of information passing to the memcache item.
+### **Example: Verify session**
 
-### **Example: Maintaining a Session**
-
-  Due to the amount of work in creating a session, maintaining a session that already exists is very simple.
+  The action of verifying a sessions and to retrieve said user in the same process is the very simple action of calling a single function. 
 
   This is an example for GoLang Appengine project:
   ```go
-  if sessionError := MaintainSession(w, r); sessionError != nil {
-    // At this point one of two things has occurred
-    // 1. User is not registered with this website
-    // 2. User has timed out from their last session
-    // You may handle this however you wish.
-  }
+  u,sessionErr := GetUserFromSession(res,req)
+  HandleError(sessionErr)
+
+  // If returned error is nil, user information is stored in u.
   ```
-
-### **Example: Verifying Permission Level**
-
-  Checking that a user has correct permissions is just as simple as checking that they are logged in.
-
-  This is an example for GoLang Appengine project:
-  ```go
-  if validPerm, permissionErr := HasPermission(w, r, MinimalPermissionLevel); !permissionErr {
-    // User has not passed permissions,
-    // You may handle this however you wish.
-  }
-  // User has passed with minimal permissions
-  ```
-
-### **Example: Retrieving a Logged-In User's Info**
-
-  This is an example for GoLang Appengine project:
-  ```go
-  userInformation, retrievalError := GetPermissionUserFromSession(ctx)
-  HandleError(retrievalError)
-  ```
-
-  userInformation, in this context, is a PermissionUser. If there exists an error, it will detail what has gone wrong with retrieval; in this situation permission user will also be a nil-valued PermissionUser struct.
