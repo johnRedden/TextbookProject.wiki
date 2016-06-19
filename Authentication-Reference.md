@@ -8,19 +8,12 @@ Authenticating users and maintaining session is an important part of any website
 
 ### **Login**
 
-  Login and registration are found at the url's `/login` and `/register` respectively. Both have functionality to redirect back to the original page if `?redirect` has been set to the url of the caller. Login will redirect over to registration if it detects that the user has never logged in before.
-
-  Registration has additional functionality of asking for more information from the user. Currently, this is set to just a screen name; but more can easily be added later.
+  The actions of login are found at the url `/login`. This handler has the functionality to prompt a user to sign-in with a valid google account. Once an account is verified, it will then attempt to find that user's local information. If valid information is found, then a session is set based off of the user id and the user is redirected to any directory off of root, including root itself.
 
 ### **Session**
 
-  Session is handled in a two pronged approach: Local cookie, and server-side memcache.
+  Session is handled in as a cookie on the user's machine holding their specific UUID. This cookie is titled "Session" and will remain on the user's machine until manually deleted.
 
-  The cookie on the user machine for session is titled "Session" and will delete in one hour from creation or last update. This memory holds the user's uuid from the generic google login.
-
-  Server-side memcache on the other hand holds the user's Permission User. This is a structure that will be detailed later. This too deletes one hour after creation. For more information on memcache you may read google's [memcache Documentation](https://cloud.google.com/appengine/docs/go/memcache/reference).
-
-  
 Examples
 ===============================
 
