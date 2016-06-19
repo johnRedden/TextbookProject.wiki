@@ -22,7 +22,7 @@
   - [Login Structure](Authentication Reference#structure)
   - [Examples](Authentication Reference#examples)
 - [User Information](User Information)
-  - [User Structure](User Information#user)
+  - [User Structure](User Information#user-structure)
   - [Permission Levels](User Information#permission)
   - [Examples](User Information#examples)
 - [[Admin Console]]
