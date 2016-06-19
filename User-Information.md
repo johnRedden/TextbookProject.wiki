@@ -29,3 +29,16 @@ type User struct {
   
   Internally, these are handled as enumerated integers. Administrator is set as the highest numbered permission level.
 
+Examples
+===============================
+
+### **Example: Verifying a user's permission**
+  ```go
+  if ok,_ := HasPermission(res, req, AdminPermissions); !ok {
+    // Logged in user has failed permission check.
+    // Preform whatever actions necessary for this case. 
+  }
+
+  // User has passed permission check; ergo, user is logged in and has permission level of at least Admin.
+  // Continue with whatever action needed permission.
+  ```
