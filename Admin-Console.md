@@ -8,31 +8,42 @@ This section details actions that can be taken by administrative users within th
 
 ### **Accessing The Console**
   
-  Accessing the Admin Console is very simple. After logging in with a user who already has Admin privliages, go to the url `/admin`
+  Accessing the Admin Console is very simple. After logging in with a user who already has Admin privileges, go to the url `/admin`
 
-  _Startup Privlages:_ On startup, only the user who deployed the project has admin privlages. They can then elect to elevate users as detailed below.
+  Once the response field has the text "Console Ready!", the admin console is completely live. If you do not see this message, check your javascript permissions. There are currently `5` tasks that can be accomplished with the admin console. Documentation on these actions are below. The response field is read only but there are two actions that can be done with the buttons provided on the right. The eraser button will clear the console of all current messages, the contrast icon will change the text field to have a darker color for easy reading.
+
+  _Startup Privileges:_ On startup, only the user who deployed the project has admin privileges. They can then elect to elevate users as detailed below.
 
 ### **Changing a User's Permission Level**
   
-  Within the console, to change a user's permission type the user's email in the box provieded under "Change User's Premission" and select the new permission desired.
+  Within the console, to change a user's permission type the user's email in the box provided under "Change User's Permission" and select the new permission desired.
 
-  The console will let you know if the action completed successfully.
+  The console will log all responses in the response field below.
+
+### **Creating an Invite user**
+
+  You may invite a new user with a preset permission level with the form "Invite URL". This will create a temporary user that may be invited in using this unique url. This can only be used once and the temporary user will be deleted within 72 hours.
 
 ### **Checking the Permission Level of a User**
   
-  Within the console, to check a users permission, type their email in the box provided below the label "Check User's Permission" and submit.
+  To check a users permission, type their email in the box provided below the label "Check User's Permission" and submit.
 
-  The console will provide the information or an error if the action could not be completed.
-
-### **Force a User to Log Out**
-  
-  Within the console, to force a logout type a user's email into the box provided and hit submit. 
-
-  If the user is currently logged in, a success message will be shown. Otherwise the console will provide the information or an error if the action could not be completed.
+  The console will log the information or an error if the action could not be completed.
 
 ### **Delete a User's Registration**
 
-  This call will delete a user--by email--from Users, Memchache, and Permissions; thereby also forcing a logout. It is a forward call only and will always return success if the calling user has the permission to do so.
+  This call will delete a user--by email--from Users, Logins, and memcache; thereby also forcing a logout. This call will log relevant errors if there are any.
+
+### **Email Lookup**
+
+  If you only have the username of a user you may query the Users table with said name on form "Email Lookup". The console will place all results in the log.
+
+  __Example: Query name of "Bob"__
+  ```
+bob : Results
+    email1@example.com
+    email2@example.com
+  ```
 
 To Be Implemented:
 =============================
