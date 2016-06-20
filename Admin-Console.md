@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ **Admin Console**
 
-_These calls are limited to authorized users only, refer to [Authentication](Authentication Reference) to better understand the nature of this requirement._
+_These calls are limited to authorized users only, refer to [Permissions](User%20Information#permission-levels) to better understand the nature of this requirement._
 
 Current Permission Requirement: **Administrator**
 
