@@ -4,6 +4,8 @@ This section of the wiki is to describe the structure of a textbook and it's man
 
 - [Images](Image Reference)
 
+All of these structures implement Retrievable. More information about this can be found among that project's [documentation](https://godoc.org/github.com/Esseh/retrievable).
+
 ## Catalogs
 
 ```go
@@ -45,6 +47,7 @@ type Chapter struct {
     Title       string
     Version     float64       `datastore:",noindex"`
     Description template.HTML `datastore:",noindex"`
+    Order       int
     Parent      int64
     ID          int64 `datastore:"-"`
 }
@@ -52,7 +55,7 @@ type Chapter struct {
 
 A chapter is a child of book in that it is one sub-section of a book's topics. It has Title, Version, Description, Parent ID(in book), and an internal ID.
 
-It's functionality is as a topical binding to all structures defined below. A chapter knows itself by Title, ID, and Parent. A chapter holds no meaning outside of the confines of a book.
+It's functionality is as a topical binding to all structures defined below. A chapter knows itself by Title, ID, and Parent. It also knows vague information about itself in context of its siblings through order. A chapter holds no meaning outside of the confines of a book.
 
 ## Sections
 
@@ -61,6 +64,7 @@ type Section struct {
     Title       string
     Version     float64       `datastore:",noindex"`
     Description template.HTML `datastore:",noindex"`
+    Order       int
     Parent      int64
     ID          int64 `datastore:"-"`
 }
@@ -68,7 +72,7 @@ type Section struct {
 
 A section if a child of chapter in that it is one sub-section of a chapter's topic. It has Title, Version, Description, Parent ID(in chapter), and an internal ID.
 
-It's functionality is as a functional binding to all structures defined below. A section knows itself by Title, ID, and Parent. A section holds no meaning outside of the confines of a chapter.
+It's functionality is as a functional binding to all structures defined below. A section knows itself by Title, ID, and Parent. It knows vague information about its siblings through order. A section holds no meaning outside of the confines of a chapter.
 
 ## Objectives
 
@@ -77,6 +81,7 @@ type Objective struct {
     Title        string
     Version      float64 `datastore:",noindex"`
     Author       string
+    Order        int
     Content      template.HTML `datastore:",noindex"`
     KeyTakeaways template.HTML `datastore:",noindex"`
     Parent       int64
@@ -95,11 +100,13 @@ type Exercise struct {
     Instruction string
     Question    template.HTML `datastore:",noindex"`
     Solution    template.HTML `datastore:",noindex"`
+    Answer      template.HTML `datastore:",noindex"`
+    Order       int
     Parent      int64
     ID          int64 `datastore:"-"`
 }
 ```
 
-An Exercise is a child of objective in that it is one problem to demonstrate or teach the learning topic of objective. It has Instruction, Question, Solution, Parent (in objective), and an internal ID.
+An Exercise is a child of objective in that it is one problem to demonstrate or teach the learning topic of objective. It has Instruction, Question, Solution,Answer,Order, Parent (in objective), and an internal ID.
 
 It's functionality is as a small example of the topic above it. An exercise knows itself by Instruction, Parent, and ID. It holds little meaning outside of an objective.
