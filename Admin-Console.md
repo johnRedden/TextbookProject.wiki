@@ -38,25 +38,9 @@ This section details actions that can be taken by administrative users within th
 
   If you only have the username of a user you may query the Users table with said name on form "Email Lookup". The console will place all results in the log.
 
-  __Example: Query name of "Bob"__
+  _Example: Query name of "Bob"_
   ```
 bob : Results
     email1@example.com
     email2@example.com
   ```
-
-To Be Implemented:
-=============================
-
-This section is not currently implemented but details functionality for the future.
-
-- [ ] **Email Lookup**
-  - Given username, return a list of emails that have this username.
-- [ ] **Memory Console**
-  - Sub-Console to facilitate addition and deletion of large quantities of information.
-- [ ] **Flush Memory**
-  - Sub functionality of Memory Console. Delete all current memory including Users table. This would force a complete server restart.
-- [ ] **Messages Field**
-  - To better read information returned, have a field for all returned messages.
-  - [ ] Clear button
-    - To clear information from this field.
