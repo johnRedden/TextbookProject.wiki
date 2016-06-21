@@ -54,6 +54,15 @@ Singular readers are calls designed for the _complete_ information of a particul
 
   Will return an html snippet view on a singular objective. Errors are in the form of html snippets including information regarding the nature of the error. ID is an existing objective id of a well formed 64 bit integer.
 
+* **/api/parent/:KIND/:ID**
+  ```
+  Method: GET
+  Results: JSON
+  Mandatory Parameters: ID
+  ```
+
+  Given the required parameters of an objects id and it's kind, this call will return a collection of ID's that make up the object's parent structure. After Status:Success is seen, may check Results for a json object containing Titles for books down to objectives, IDs ob books down to objective, order of chapter down to objective. 
+
 ### **Collection**
 
 Singular readers are calls designed for the _general_ information of a particular set of entities.
@@ -62,11 +71,13 @@ Singular readers are calls designed for the _general_ information of a particula
   ```
   Method: GET
   Results: JSON
+  Options: None
   ```
 
-  Call will return a complete list of all currently available catalogs. No options exist to narrow the results.
+  Call will return a complete list of all currently available catalogs. No options exist to narrow the results. Results are organized by Title.
 
   Error are of the form as http 503(Internal Server Error) errors. Check the header of the incoming request for more information regarding the error.
+
 * /api/books.json
   ```
   Method: GET
@@ -74,7 +85,7 @@ Singular readers are calls designed for the _general_ information of a particula
   Results: JSON
   ```
 
-  Call will return a list of currently available books. Results may be limited by catalog books are listed under. Errors are handled same as above.
+  Call will return a list of currently available books. Results may be limited by catalog books are listed under. Returned order is by Title. Errors are handled same as above.
 * /api/chapters.json
   ```
   Method: GET
@@ -82,7 +93,8 @@ Singular readers are calls designed for the _general_ information of a particula
   Results: JSON
   ```
 
-  Call will return a list of currently available chapters. Results may be limited by id of parent book. Errors are handled same as above.
+  Call will return a list of currently available chapters. Results may be limited by id of parent book. Results are ordered by Order then Title. Errors are handled same as above.
+
 * /api/sections.json
   ```
   Method: GET
@@ -90,7 +102,8 @@ Singular readers are calls designed for the _general_ information of a particula
   Results: JSON
   ```
 
-  Call will return a list of currently available sections. Results may be limited by id of parent chapter. Errors are handled same as above.
+  Call will return a list of currently available sections. Results may be limited by id of parent chapter. Results are ordered by Order then Title. Errors are handled same as above.
+
 * /api/objectives.json
   ```
   Method: GET
@@ -98,7 +111,17 @@ Singular readers are calls designed for the _general_ information of a particula
   Results: JSON
   ```
 
-  Call will return a list of currently available objectives. Results may be limited by id of parent section. Errors are handled same as above.
+  Call will return a list of currently available objectives. Results may be limited by id of parent section. Results are ordered by Order then Title. Errors are handled same as above.
+
+* /api/exercises.json
+  ```
+  Method: GET
+  Optional Parameters: ObjectiveID, IKind
+  Results: JSON
+  ```
+
+  Call will return a list of currently available objectives. Results may be limited by id of parent objective or  exact string match of instruction. Results are ordered by Order then Instruction. Errors are handled same as above.
+
 * /api/toc.xml
   ```
   Method: GET
