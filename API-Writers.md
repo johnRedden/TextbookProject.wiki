@@ -60,7 +60,7 @@ Successful calls will additionaly have a key "object" this will include `Title` 
     ```
     Method: POST
     Mandatory Parameters: {BookID, ChapterName} OR {ID}
-    Optional Parameters: Version, Description
+    Optional Parameters: Version, Description, Order
     Results: JSON
     ```
 
@@ -72,7 +72,7 @@ Successful calls will additionaly have a key "object" this will include `Title` 
     ```
     Method: POST
     Mandatory Parameters: {ChapterID, SectionName} OR {ID}
-    Optional Parameters: Version, Description
+    Optional Parameters: Version, Description, Order
     Results: JSON
     ```
 
@@ -84,7 +84,7 @@ Successful calls will additionaly have a key "object" this will include `Title` 
     ```
     Method: POST
     Mandatory Parameters: {SectionID, ObjectiveName} OR {ID}
-    Optional Parameters: Version, Content, KeyTakeaways, Author
+    Optional Parameters: Version, Content, KeyTakeaways, Author, Order
     Results: JSON
     ```
 
@@ -96,7 +96,7 @@ Successful calls will additionaly have a key "object" this will include `Title` 
     ```
     Method: POST
     Mandatory Parameters: {ObjectiveID} OR {ID}
-    Optional Parameters: Instruction, Question, Solution
+    Optional Parameters: Instruction, Question, Solution, Answer, Order
     Results: JSON
     ```
 
